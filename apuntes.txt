@@ -1,0 +1,12 @@
+                             GAME JAM
+EsPaCiO: Spaceway Medics
+
+Necesito poner en la jam: un archivo .exe, .py, un ejcutable de la web: eso
+se puede hacer en pygbag o con este video:https://www.google.com/search?q=how+to+make+a+pygame+game+playable+in+the+web+with+pygbag&oq=how+to+make+a+pygame+game+playable+in+the+web+with+pygbag&gs_lcrp=EgZjaHJvbWUyBggAEEUYQDIHCAEQIRigAdIBCDUyNjlqMGoxqAIAsAIA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:e6f0df7e,vid:6PhDmpBcezQ,st:141
+
+Ideas:
+	* Una ventana que sea el espacio y tengas que huir de cosas teniendo en cuenta gravedades
+	* Una ambulancia que va por el espacio a toda velocidad
+
+La intro sea como en star wars: Las letras bajando
+SONIDOS: https://sfxr.me/
